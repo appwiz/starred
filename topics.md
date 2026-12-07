@@ -725,6 +725,7 @@
 
 ## cli 
 
+- [xbox/cli](https://github.com/xbox/cli) - Build, release, and operate XBOX games from your terminal, scripts, and AI agents.
 - [vladkens/macmon](https://github.com/vladkens/macmon) - 🦀🌡️ Real-time system monitor for Apple Silicon Macs. No sudo. TUI, JSON/Prometheus metrics server, and Rust library.
 - [anthropics/anthropic-cli](https://github.com/anthropics/anthropic-cli) - The CLI for the Claude API
 - [chr15m/runprompt](https://github.com/chr15m/runprompt) - Run LLM prompts from your shell
@@ -1246,6 +1247,7 @@
 
 ## game-development 
 
+- [xbox/cli](https://github.com/xbox/cli) - Build, release, and operate XBOX games from your terminal, scripts, and AI agents.
 - [emilk/egui](https://github.com/emilk/egui) - egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native
 - [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame) - One framework for creating powerful cross-platform games.
 - [love2d/love](https://github.com/love2d/love) - LÖVE is an awesome 2D game framework for Lua.
@@ -1259,6 +1261,7 @@
 
 ## gamedev 
 
+- [xbox/cli](https://github.com/xbox/cli) - Build, release, and operate XBOX games from your terminal, scripts, and AI agents.
 - [emilk/egui](https://github.com/emilk/egui) - egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native
 - [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame) - One framework for creating powerful cross-platform games.
 - [love2d/love](https://github.com/love2d/love) - LÖVE is an awesome 2D game framework for Lua.
