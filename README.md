@@ -129,6 +129,7 @@
 
 ## C# # 
 
+- [resumex/doom-over-dns](https://github.com/resumex/doom-over-dns) - Play Doom entirely from DNS records. (PowerShell 7+)
 - [xbox/cli](https://github.com/xbox/cli) - Build, release, and operate XBOX games from your terminal, scripts, and AI agents.
 - [microsoft/foundry-local-on-windowsserver-samples](https://github.com/microsoft/foundry-local-on-windowsserver-samples) - Foundry local on Windows Server samples
 - [MonoGame/MonoGame](https://github.com/MonoGame/MonoGame) - One framework for creating powerful cross-platform games.
@@ -324,6 +325,7 @@
 
 ## Go 
 
+- [ekristen/aws-nuke](https://github.com/ekristen/aws-nuke) - Remove all the resources from an AWS account
 - [blacktop/ipsw](https://github.com/blacktop/ipsw) - iOS/macOS Research Swiss Army Knife
 - [emergingrobotics/gorai](https://github.com/emergingrobotics/gorai) - Go-based Robotics Framework built around NATS.io
 - [anthropics/anthropic-cli](https://github.com/anthropics/anthropic-cli) - The CLI for the Claude API
